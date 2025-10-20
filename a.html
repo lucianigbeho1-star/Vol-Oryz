@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vol'Oryz - Vente d'animaux</title>
+    <link rel="stylesheet" href="a.css">
+</head>
+<body background="logo/img/53def572-7904-4634-b892-18f002e19520.jpeg">
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <img src="logo/1760814514378 (1).jpg" alt="logo" width="200px" height="200px">
+            <h1>Vol'Oryz</h1>
+            <p class="slogan">Élevé avec art. Savouré avec délice.</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#boutique">Boutique</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <h2>Bienvenue chez Vol'Oryz</h2>
+        <p>Bienvenue chez <strong>Vol'Oryz</strong>, votre entreprise d'élevage et de Vente d'animaux de qualité. <br> Nous mettons un point d' honneur à offrir à nos clients des produits issus d'un élevage sain, naturel et respectueux de la nature et du bien-être animal. <br> Nos <strong color="red">Lapin</strong>, <strong color="red">Poulet</strong> et <strong color="red">Œufs</strong> sont élevés avec soin, nourris naturellement et surveillés quotidiennement . <br>Chez VOl'Oryz, chaque animal grandit dans un environnement propre, équilibré et favorable à sont developpement. <br> Mais notre mission ne s'arrête pas là: Nous allons plus loin pour satisfaire toutes vos envies. <br> Pour les clients qui souhaitent <strong>deguster directement nos produits</strong>, nous proposons également un service culinaire  unique. <br> Sur commande, nous vous préparerons des repas à base de viande fraîche, marinée et cuisinée avec passion selon vos goûts et vos préferances. <br> Que ce soit pour un dîner familial, un évenement spécial ou un service traiteur complet, <strong>Vol'Oryz</strong> mais sont savoir-faire à votre disposition pour transformer la qulité de nos produits en véritables moments de plaisir.
+        Avec <strong>Vol'Oryz</strong>, vous choisissez bien plus qu'un simple élevage: <br> Vous choisissez une expérience authentique, un goût incomparble et une satisfaction sans pareil. <center>Élevé avec art. Savouré avec délice.</center></p>
+        <p>Découvrez notre univers et savourez l'excellence du goût authentique</p>
+    </section>
+
+    <!-- Modal de commande -->
+     <div id="oderModal" class="modal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="odreTitle">
+            <button class="modal-close" id="closeModal" aria-label="Fermer">&times;</button>
+            <h3 id="odreTitle">Commender un repas-Vol'Oryz</h3>
+            <p class="moda-sup">Remplissez le formulaire ci-dessous. Nous vous contacterons pour confirmer</p>
+            <form id="odreForm" class="odre-form">
+                <label>Nom et prénom <input type="text" name="fullname" required></label>
+                        <label >Téléphone <input type="tel" name="phone" required></label>
+                        <label>Email(optionnel) <input type="email"  name="email"></label>
+                        <label>choix du produit 
+                    <select name="product" required>
+                        <option value="Lapin">Lapin-6000fr</option>
+                        <option value="poulet">Poulet-2500fr</option>
+                        <option value="Œufs">Lot d'œufs-2200fr</option>
+                        <option value="menu">Menu préparé (sur mesure)</option>
+                    </select>
+                </label>
+                 <label>Quantité
+                   <input type="number" name="quantity" min="1" value="1"required>
+                </label>
+                <label>Préférences / cuissons / remarques
+                    <textarea name="notes" rows="3" placeholder="Ex: cuissons, épices, allergie..."></textarea>
+                </label>
+                <label>Adresse de livraison (ou lieu de retrait)
+                    <input type="text" name="Adresse" required>
+                 </label>
+                <label>Date souhaité
+                    <input type="date" name="date" required>
+                 </label>
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Envoyer la demande</button>
+                    <button type="button" class="btn-outline" id="cancelBtn">Annuler</button>
+                </div>
+            </form>
+            <div id="oderSummary" class="oder-Summary" class="oder-Summary" aria-live="polite" style="display: none;">
+                    <!-- Récapitulatif affiché après envoi -->
+            </div>
+        </div>
+     </div>
+    <!-- Section Boutique -->
+    <section id="boutique">
+        <h2>Nos produits</h2>
+        <p class="section-intro">Des élevés localement, vendus avec garantie qualité.</p>
+        <div class="animal-list">
+            <div class="animal-card">
+                <img src="logo/img/rabbit.jpeg" alt="Lapin">
+                <div class="animal-info">
+                    <h3>Lapin</h3>
+                    <p>Nos lapins sont élevés avec soin, nourris sainement et garantis sans antibiotiques. <br>Leur viande tendre et savoureuse est parfaite pour vos plats familiaux.</p>
+                    <p class="price">Prix : 6000FR</p>
+                    <button class="btn-primary">Acheter</button>
+               </div> 
+            </div>
+
+            <div class="animal-card">
+                <img src="logo/img/Poux des poules _ l'astuce imparable pour s'en débarrasser.jpeg" alt="Poulet">
+                <div class="animal-info">
+                    <h3>Poulet</h3>
+                    <p>Nos poulets sont élevés en palin air. Leur goût authentique et leur chair ferme rappellent leur saveurs d' autrefois.</p>
+                    <p class="price">Prix : 2500FR</p>
+                    <button>Acheter</button>
+                </div>    
+            </div>
+
+            <div class="animal-card">
+                <img src="logo/img/Comment bien choisir ses œufs de poule _ Décryptage_.jpeg" alt="Oeufs">
+                <div class="animal-info">
+                    <h3>Oeufs</h3>
+                    <p>Œufs 100% naturels, pondus chaque matin par nos poules nourries saienement. <br>Riches en protéines, idéals pour votre santé.</p>
+                    <p class="price">Prix : 2200FR</p>
+                    <button>Acheter</button>
+                </div>    
+            </div>
+           <div class="hero-buttons">
+                <a href="#boutique" class="btn-primary">Voir la boutique</a>
+                <a href="#contact" class="btn-outline">Nous contacter</a>
+                <button id="oderBtn" class="btn-cta">Commander un repas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact">
+        <h2>Contactez-nous</h2>
+        <p>Email : lucianigbeho1@gmail.com</p>
+        <p>Téléphone : +229 0143807142</p>
+        <p>Adresse : Porto-Novo, Bénin</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Vol'Oryz. Tous droits réservés.</p>
+    </footer>
+<script>
+  // --- Sécurité : attendre que le DOM soit prêt ---
+  document.addEventListener('DOMContentLoaded', function() {
+
+    const orderBtn = document.getElementById('orderBtn');
+    const orderModal = document.getElementById('orderModal');
+    const closeModal = document.getElementById('closeModal');
+    const cancelBtn = document.getElementById('cancelBtn');
+    const orderForm = document.getElementById('orderForm');
+    const orderSummary = document.getElementById('orderSummary');
+
+    if(!orderModal) {
+      console.error('Modal non trouvé : vérifie que l\'élément #orderModal existe dans le HTML.');
+      return;
+    }
+
+    // Ouvre le modal
+    function openModal() {
+      orderModal.style.display = 'flex';
+      orderModal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    // Ferme le modal et réinitialise
+    function closeModalFn() {
+      orderModal.style.display = 'none';
+      orderModal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if(orderForm) {
+        orderForm.style.display = '';
+        orderForm.reset();
+      }
+      if(orderSummary) orderSummary.style.display = 'none';
+    }
+
+    // Bouton commander (si présent)
+    if(orderBtn) orderBtn.addEventListener('click', openModal);
+
+    // Fermeture
+    if(closeModal) closeModal.addEventListener('click', closeModalFn);
+    if(cancelBtn) cancelBtn.addEventListener('click', closeModalFn);
+
+    // Clic en dehors du dialog pour fermer
+    orderModal.addEventListener('click', function(e){
+      if(e.target === orderModal) closeModalFn();
+    });
+
+    // Récupère tous les boutons "Acheter" et les rattache pour pré-remplir le modal
+    document.querySelectorAll('.animal-item, .animal-card').forEach(item => {
+      const buyBtn = item.querySelector('button, .btn-primary');
+      if(!buyBtn) return;
+      buyBtn.addEventListener('click', function(e){
+        e.preventDefault();
+        // si le modal existe, on l'ouvre et on pré-remplit le champ "product" si présent dans le modal
+        openModal();
+        // essayer d'extraire nom du produit
+        const nameEl = item.querySelector('h3, h2');
+        const priceEl = item.querySelector('.price, p');
+        const productName = nameEl ? nameEl.textContent.trim() : '';
+        // remplissage si select présent
+        if(orderForm) {
+          const select = orderForm.querySelector('select[name="product"]');
+          const inputAddress = orderForm.querySelector('input[name="address"]');
+          const qty = orderForm.querySelector('input[name="quantity"]');
+          if(select && productName) {
+            // tente de sélectionner l'option correspondante, sinon crée une valeur "menu"
+            const opt = Array.from(select.options).find(o => o.textContent.toLowerCase().includes(productName.toLowerCase()));
+            if(opt) select.value = opt.value;
+            else select.value = 'menu';
+          }
+          if(qty) qty.value = 1;
+          if(inputAddress) inputAddress.focus();
+        }
+      });
+    });
+
+    // Soumission du formulaire (affiche récapitulatif)
+    if(orderForm) {
+      orderForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        const data = new FormData(orderForm);
+        const productText = (() => {
+          const sel = orderForm.querySelector('select[name="product"]');
+          if(sel) return sel.options[sel.selectedIndex].text;
+          return data.get('product') || 'Produit';
+        })();
+
+        const summaryHTML = `
+          <h4>Demande envoyée</h4>
+          <p>Merci <strong>${escapeHtml(data.get('fullname') || '')}</strong> — nous avons bien reçu votre demande.</p>
+          <ul>
+            <li><strong>Téléphone :</strong> ${escapeHtml(data.get('phone')||'')}</li>
+            <li><strong>Produit :</strong> ${escapeHtml(productText)}</li>
+            <li><strong>Quantité :</strong> ${escapeHtml(data.get('quantity')||'1')}</li>
+            <li><strong>Date :</strong> ${escapeHtml(data.get('date')||'')}</li>
+            <li><strong>Adresse :</strong> ${escapeHtml(data.get('address')||'')}</li>
+          </ul>
+          <p>Remarques : ${escapeHtml(data.get('notes')||'Aucune')}</p>
+          <p>Nous vous contacterons bientôt pour confirmer la commande et les détails de paiement.</p>
+          <div style="text-align:right;margin-top:10px;">
+            <button id="closeAfter" class="btn-primary">Fermer</button>
+          </div>
+        `;
+        orderSummary.innerHTML = summaryHTML;
+        orderForm.style.display = 'none';
+        orderSummary.style.display = 'block';
+
+        // fermer bouton
+        const closeAfter = document.getElementById('closeAfter');
+        if(closeAfter) closeAfter.addEventListener('click', closeModalFn);
+      });
+    }
+
+    // petite fonction d'échappement pour éviter injection dans le résumé
+    function escapeHtml(str) {
+      if(!str) return '';
+      return String(str)
+        .replaceAll('&','&amp;')
+        .replaceAll('<','&lt;')
+        .replaceAll('>','&gt;')
+        .replaceAll('"','&quot;')
+        .replaceAll("'",'&#39;');
+    }
+
+  }); // DOMContentLoaded
+</script>
+</body>
+</html>
